@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcards de CSS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cartoes.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Flashcards de CSS</h1>
+    <p class="instrucao">Passe o mouse ou selecione um cartão para ver a resposta.</p>
+    <section class="cartoes" aria-label="Cartões de estudo">
+      <button class="cartao" type="button" aria-label="O que o padding faz? Virar cartão" aria-pressed="false">
+        <span class="cartao-interno">
+          <span class="face frente"><img src="padding-frente.png" alt="">O que o padding faz?</span>
+          <span class="face verso"><img src="padding-verso.png" alt="">Cria espaço entre o conteúdo e a borda do cartão.</span>
+        </span>
+      </button>
+      <button class="cartao" type="button" aria-label="Para que serve display: flex? Virar cartão" aria-pressed="false">
+        <span class="cartao-interno">
+          <span class="face frente"><img src="flex-frente.png" alt="">Para que serve <code>display: flex</code>?</span>
+          <span class="face verso"><img src="flex-verso.png" alt="">Organiza os elementos filhos. Na direção padrão, eles ficam lado a lado.</span>
+        </span>
+      </button>
+      <button class="cartao" type="button" aria-label="Como o cartão vira no CSS? Virar cartão" aria-pressed="false">
+        <span class="cartao-interno">
+          <span class="face frente"><img src="giro-frente.png" alt="">Como o cartão vira no CSS?</span>
+          <span class="face verso"><img src="giro-verso.png" alt=""><span><code>rotateY(180deg)</code> gira o cartão no eixo vertical para revelar o verso.</span></span>
+        </span>
+      </button>
+    </section>
+  </main>
+</body>
+</html>
